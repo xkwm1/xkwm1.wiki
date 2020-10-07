@@ -1,0 +1,7 @@
+ * [Home](https://github.com/xkwm1/xkwm1/wiki)
+  * [Help](https://github.com/xkwm1/xkwm1/wiki/Help)
+  * [Versions & Updates](https://github.com/xkwm1/xkwm1/wiki/Versions-&-Updates)
+    * [v1.0]()
+      * [v1.0.1](https://github.com/xkwm1/xkwm1/releases/tag/v1.0.1)
+      * [v1.0.2](https://github.com/xkwm1/xkwm1/releases/tag/v1.0.2)
+  * [Known Bugs](https://github.com/xkwm1/xkwm1/wiki/Known-Bugs)
